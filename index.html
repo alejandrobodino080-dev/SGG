@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SGG - Iniciar Sesion</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.8.0/sql-wasm.js"></script>
+</head>
+<body>
+    <header class="header">
+        <div class="logo-container">
+            <h1>SGG</h1>
+            <p>Sistema de Gestion de Gastos</p>
+        </div>
+        <button id="theme-toggle" class="btn-secondary">Modo Oscuro</button>
+    </header>
+
+    <main class="container">
+        <section class="card auth-card">
+            <h2>Iniciar Sesion</h2>
+            <form id="login-form">
+                <div class="form-group">
+                    <label for="login-email">Usuario o Email</label>
+                    <input type="text" id="login-email" required placeholder="usuario@sgg.com">
+                </div>
+                <div class="form-group">
+                    <label for="login-password">Contrasena</label>
+                    <div class="password-wrapper">
+                        <input type="password" id="login-password" required>
+                        <button type="button" id="toggle-password" class="btn-icon">Ver</button>
+                    </div>
+                </div>
+                <button type="submit" id="btn-login" class="btn-primary">Iniciar Sesion</button>
+            </form>
+            <div id="login-message" class="message-banner"></div>
+            <div class="auth-links">
+                <a href="registro.html">Crear cuenta</a> | <a href="recuperar.html">Recuperar contrasena</a>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/config.js"></script>
+    <script src="js/db.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/login.js"></script>
+</body>
+</html>

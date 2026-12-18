@@ -1,0 +1,48 @@
+/* SGG Global Styles */
+:root {
+    --bg-main: #f4f6f9;
+    --bg-card: #ffffff;
+    --text-primary: #1f2937;
+    --text-secondary: #6b7280;
+    --primary: #2563eb;
+    --success: #059669;
+    --danger: #dc2626;
+    --border: #e5e7eb;
+}
+
+[data-theme="dark"] {
+    --bg-main: #0f172a;
+    --bg-card: #1e293b;
+    --text-primary: #f8fafc;
+    --text-secondary: #94a3b8;
+    --primary: #3b82f6;
+    --success: #10b981;
+    --danger: #ef4444;
+    --border: #334155;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, sans-serif; }
+body { background-color: var(--bg-main); color: var(--text-primary); min-height: 100vh; }
+.header { background: var(--bg-card); padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--border); }
+.header-actions { display: flex; gap: 1rem; align-items: center; }
+.container { max-width: 1100px; margin: 2rem auto; padding: 0 1rem; }
+.card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 8px; padding: 1.5rem; margin-bottom: 1.5rem; }
+.auth-card { max-width: 420px; margin: 3rem auto; }
+.form-group { margin-bottom: 1rem; display: flex; flex-direction: column; gap: 0.3rem; }
+input, select { padding: 0.6rem; border: 1px solid var(--border); border-radius: 6px; background: var(--bg-card); color: var(--text-primary); }
+.btn-primary { background: var(--primary); color: white; border: none; padding: 0.6rem 1.2rem; border-radius: 6px; cursor: pointer; }
+.btn-secondary { background: transparent; border: 1px solid var(--border); color: var(--text-primary); padding: 0.5rem 1rem; border-radius: 6px; cursor: pointer; }
+.btn-danger { background: var(--danger); color: white; border: none; padding: 0.5rem 1rem; border-radius: 6px; cursor: pointer; }
+.dashboard-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+.summary-card { text-align: center; }
+.form-card, .reports-card, .history-card { grid-column: span 3; }
+.form-row { display: flex; gap: 1rem; }
+.form-row .form-group { flex: 1; }
+.charts-container { display: flex; gap: 2rem; margin-top: 1rem; }
+.chart-box { flex: 1; background: var(--bg-main); padding: 1rem; border-radius: 6px; }
+table { width: 100%; border-collapse: collapse; text-align: left; }
+th, td { padding: 0.75rem; border-bottom: 1px solid var(--border); }
+.hidden { display: none; }
+.message-banner { margin-top: 1rem; padding: 0.5rem; border-radius: 6px; display: none; font-weight: bold; }
+.message-banner.success { display: block; background: rgba(5, 150, 105, 0.2); color: var(--success); }
+.message-banner.error { display: block; background: rgba(220, 38, 38, 0.2); color: var(--danger); }
